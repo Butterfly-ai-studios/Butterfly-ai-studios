@@ -4,7 +4,7 @@
 
 **AI Product Builder · Founding AI Engineer · Voice AI, LLM Systems & SaaS**
 
-I plan, design and ship real products with AI. Founder of **VOOQIO** (a 24/7 AI front-office voice agent for small businesses) and **Foundqio** (an AI visibility SaaS that helps small businesses get found in AI search). Based in Dhaka, Bangladesh — working worldwide, remote.
+I plan, design and ship real products with AI. Founder of **[VOOQIO](https://vooqio.ca)** (a 24/7 AI front-office voice agent for small businesses) and **[Foundqio](https://foundqio.com)** (an AI visibility SaaS that helps small businesses get found in AI search). Based in Dhaka, Bangladesh — working worldwide, remote.
 
 My way of working: understand the customer's problem first, design the system, build it with AI engineering tools, review every line, test it like a user, and ship it. Fourteen years of professional experience across product, sales and operations; the last years fully focused on building AI products that earn money in the real world.
 
@@ -16,6 +16,13 @@ My way of working: understand the customer's problem first, design the system, b
 - **AI agents & tooling** — tool-calling agents, MCP servers, structured extraction, text-to-SQL
 - **Evals & quality** — prompt evaluation harnesses and AI code-review tooling
 - **SaaS products** — from first sketch to paying customers
+
+## Products
+
+- **[Foundqio](https://foundqio.com)** — AI visibility SaaS: audits, content and reporting that help small businesses get found in AI search. A Shopify app edition — AI SEO for Shopify stores — is in development and testing.
+- **[VOOQIO](https://vooqio.ca)** — a 24/7 AI phone front-office that answers, books appointments and follows up for small businesses.
+- **Medicine Care** — pharmacy management software, sold as a CodeCanyon author: [Medicine Care](https://codecanyon.net/item/pharmacy-management-software-laravel/36422063) · [Labels & Barcodes Add-on](https://codecanyon.net/item/labels-barcodes-addon-for-medicine-care/65562066) · [MultiStore Add-on](https://codecanyon.net/item/multistore-addon/55972383) · SaaS Add-on
+- **Pet Atelier** — a premium Shopify theme for pet brands, being prepared for Theme Store submission.
 
 ## Featured projects
 
