@@ -1,4 +1,4 @@
-![Masud Hossen — AI Product Builder](banner.png)
+![Masud Hossen — AI Product Builder](banner-v2.png)
 
 # Masud Hossen
 
