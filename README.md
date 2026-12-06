@@ -28,16 +28,16 @@ My way of working: understand the customer's problem first, design the system, b
 
 Small, complete, explainable projects — each one proves one production skill:
 
-- [rag-docs-qa](https://github.com/Butterfly-ai-studios/rag-docs-qa) — RAG over your documents: chunking, embeddings, pgvector, cited answers
-- [voice-agent-starter](https://github.com/Butterfly-ai-studios/voice-agent-starter) — voice agent starter: speech in, tool calling, appointment booking, speech out
-- [llm-gateway](https://github.com/Butterfly-ai-studios/llm-gateway) — one endpoint in front of every model: keys, quotas, spend caps, audit logs
-- [tool-calling-agent](https://github.com/Butterfly-ai-studios/tool-calling-agent) — an agent that calls strict-schema tools safely, with retries
-- [structured-extractor](https://github.com/Butterfly-ai-studios/structured-extractor) — messy text in, validated JSON out, with a self-repair loop
-- [prompt-eval-harness](https://github.com/Butterfly-ai-studios/prompt-eval-harness) — measure prompt quality instead of guessing: datasets, scorers, comparisons
-- [mcp-tool-server](https://github.com/Butterfly-ai-studios/mcp-tool-server) — an MCP server written from scratch, no SDK
-- [text-to-sql-agent](https://github.com/Butterfly-ai-studios/text-to-sql-agent) — ask a database in plain English, safely (SELECT-only guard)
-- [agent-memory](https://github.com/Butterfly-ai-studios/agent-memory) — semantic + episodic memory for agents, with decay and refresh
-- [diff-reviewer](https://github.com/Butterfly-ai-studios/diff-reviewer) — deterministic + AI code review for pull request diffs
+- [rag-docs-qa](https://github.com/Butterfly-ai-studios/rag-docs-qa) — **Ask Your Documents**: question-answering over your own documents, with the sources cited (RAG, pgvector)
+- [voice-agent-starter](https://github.com/Butterfly-ai-studios/voice-agent-starter) — **Voice Agent Starter**: a phone-style agent that talks, books appointments and answers out loud
+- [llm-gateway](https://github.com/Butterfly-ai-studios/llm-gateway) — **LLM Gateway**: one door to every AI model, with per-user keys, limits, spend caps and usage logs
+- [tool-calling-agent](https://github.com/Butterfly-ai-studios/tool-calling-agent) — **Tool-Calling Agent**: an AI agent that safely uses tools to get real tasks done, with retries
+- [structured-extractor](https://github.com/Butterfly-ai-studios/structured-extractor) — **Messy Text to Clean Data**: unstructured text in, validated JSON out, with a self-repair loop
+- [prompt-eval-harness](https://github.com/Butterfly-ai-studios/prompt-eval-harness) — **Prompt Quality Tester**: measure whether a prompt is actually good, with datasets and scorers
+- [mcp-tool-server](https://github.com/Butterfly-ai-studios/mcp-tool-server) — **MCP Tool Server**: a tool server for AI agents, written from scratch with no SDK
+- [text-to-sql-agent](https://github.com/Butterfly-ai-studios/text-to-sql-agent) — **Ask Your Database**: ask questions in plain English, get safe read-only SQL answers
+- [agent-memory](https://github.com/Butterfly-ai-studios/agent-memory) — **Memory for AI Agents**: long-term semantic + episodic memory, with decay and refresh
+- [diff-reviewer](https://github.com/Butterfly-ai-studios/diff-reviewer) — **AI Code Reviewer**: automatic review of pull-request changes, deterministic checks plus AI
 - [premium-design-skill](https://github.com/Butterfly-ai-studios/premium-design-skill) — an agent skill for premium, human-crafted design that never looks AI-made
 
 ## Currently
